@@ -20,7 +20,10 @@ cd server
 npm install
 # Add your environment variables (e.g., API key) in a local .env file
 npm start
+```
+
 ### 2. client
+```bash
 cd client
 npm install
 # Start or serve the client according to your scripts
